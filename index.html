@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kirt Abueme — Portfolio</title>
+  <meta name="description" content="Kirt Abueme — Computer Science student, full-stack developer and visual novel creator from Angono, Rizal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Index-tab navigation -->
+  <nav class="tabs" aria-label="Sections">
+    <a href="#top" class="tab t-yellow">Hello</a>
+    <a href="#projects" class="tab t-pink">Projects</a>
+    <a href="#skills" class="tab t-blue">Skills</a>
+    <a href="#journey" class="tab t-green">Journey</a>
+    <a href="#contact" class="tab t-orange">Contact</a>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="polaroid reveal" style="--rot:-4deg">
+        <span class="tape tape-top"></span>
+        <div class="photo-frame">
+          <img src="KirtAbueme.jpg" alt="Portrait of Kirt Abueme" id="portrait" />
+          <div class="photo-fallback" id="portraitFallback" hidden>KA</div>
+        </div>
+        <p class="caption">that's me :)</p>
+      </div>
+
+      <div class="paper hero-note reveal" style="--rot:1.2deg">
+        <span class="tape tape-left"></span>
+        <span class="tape tape-right"></span>
+        <p class="typewriter">// portfolio — vol. 2026</p>
+        <h1>Hi, I'm <span class="marker">Kirt Abueme</span></h1>
+        <p class="lead" id="typed" data-text="Computer Science student · full-stack developer · visual novel creator"></p>
+        <p>
+          I build web systems, small games and stories — from a hackathon-winning counseling
+          platform to a psychological visual novel that has reached over 200 players.
+          Based in Angono, Rizal, Philippines.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-ink" href="#projects">See my projects ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/CheepyBBQ" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/abueme-kirt-7133a8367/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="sticky yellow drag reveal" style="--rot:5deg" data-hint>
+        <span class="pin"></span>
+        <p>🏆 1st Place<br /><small>TIPA CS Hackathon 2026</small></p>
+      </div>
+      <div class="sticky pink drag reveal" style="--rot:-6deg">
+        <span class="pin"></span>
+        <p>psst... you can drag these notes around ✏️</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <header class="section-head reveal">
+        <h2><span class="scribble">Projects</span></h2>
+        <p>Pinned to the board — click a note's button to open the live project.</p>
+      </header>
+
+      <div class="board">
+        <!-- GABAY -->
+        <article class="note paper-yellow reveal" style="--rot:-1.6deg">
+          <span class="pin"></span>
+          <div class="note-meta">
+            <span class="stamp">🏆 1st Place · Champion</span>
+            <span class="date">2026 · TIPA CS Hackathon</span>
+          </div>
+          <h3>GABAY</h3>
+          <p class="subtitle">Guidance and Counsel Appointment and Consultation System</p>
+          <p>
+            A full-stack counseling appointment system with role-based scheduling and an anonymous
+            peer-support forum, made to improve student mental-health accessibility. I led the
+            architecture and database design as team leader.
+          </p>
+          <ul class="chips">
+            <li>PHP</li><li>JavaScript</li><li>CSS</li><li>MySQL</li><li>XAMPP</li>
+          </ul>
+          <a class="btn btn-ink" href="https://gabayweb.wasmer.app/" target="_blank" rel="noopener">Open live site ↗</a>
+        </article>
+
+        <!-- A Day To Remember -->
+        <article class="note paper-blue reveal" style="--rot:1.4deg">
+          <span class="pin"></span>
+          <div class="note-meta">
+            <span class="stamp">📖 Thesis</span>
+            <span class="date">2025 – 2026</span>
+          </div>
+          <h3>“A Day To Remember”</h3>
+          <p class="subtitle">Interactive psychological visual novel</p>
+          <p>
+            Published in Ren'Py and played by over 200 people. Features dynamic branching logic,
+            loop-based state tracking and custom audio routing. I also made the original 2D
+            sprites, backgrounds and UI, and deployed its showcase site.
+          </p>
+          <ul class="chips">
+            <li>Ren'Py</li><li>Python</li><li>2D Art</li><li>Sound</li><li>Vercel</li><li>GitHub</li>
+          </ul>
+          <a class="btn btn-ink" href="https://a-day-to-remember-v1.vercel.app/" target="_blank" rel="noopener">Download &amp; info ↗</a>
+        </article>
+
+        <!-- Coffee shop -->
+        <article class="note paper-pink reveal" style="--rot:1.2deg">
+          <span class="pin"></span>
+          <div class="note-meta">
+            <span class="stamp">☕ Prototype</span>
+            <span class="date">2026 · Project</span>
+          </div>
+          <h3>Coffee Shop Order Management</h3>
+          <p class="subtitle">POS + customer self-ordering kiosk</p>
+          <p>
+            A multi-role point-of-sale and kiosk web app with staff dashboards for order tracking
+            and a points-based loyalty reward system for customers.
+          </p>
+          <ul class="chips">
+            <li>PHP</li><li>JavaScript</li><li>HTML/CSS</li><li>MySQL</li>
+          </ul>
+          <a class="btn btn-ink" href="https://kapii.wasmer.app/" target="_blank" rel="noopener">Open prototype ↗</a>
+        </article>
+
+        <!-- 4cade -->
+        <article class="note paper-green reveal" style="--rot:-1.2deg">
+          <span class="pin"></span>
+          <div class="note-meta">
+            <span class="stamp">🕹️ Team Leader</span>
+            <span class="date">2026 · Project</span>
+          </div>
+          <h3>4cade Games Web Portal</h3>
+          <p class="subtitle">Four classics, one arcade</p>
+          <p>
+            An interactive gaming portal that brings four Python-based classics — Pacman, 2048,
+            Memory Game and Tic-Tac-Toe — into a unified PHP and JavaScript interface.
+          </p>
+          <ul class="chips">
+            <li>Python</li><li>PHP</li><li>JavaScript</li>
+          </ul>
+          <a class="btn btn-ink" href="https://4cade.wasmer.app/" target="_blank" rel="noopener">Play now ↗</a>
+        </article>
+      </div>
+
+      <!-- Other work -->
+      <div class="paper lined other reveal" style="--rot:-.6deg">
+        <span class="tape tape-left"></span>
+        <h3>Additional Academic &amp; Mobile Projects</h3>
+        <ul>
+          <li>Desktop and web management systems — automated student enrollment, payroll computation and e-commerce appliance ordering — with relational schemas and CRUD in <b>Java, C#, VB.NET, PHP</b> and <b>MySQL</b>.</li>
+          <li>Native Android apps in <b>Kotlin</b> with responsive layouts, local data persistence and smooth navigation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <header class="section-head reveal">
+        <h2><span class="scribble">Skills</span></h2>
+        <p>My toolbox, written on index cards.</p>
+      </header>
+
+      <div class="cards">
+        <div class="index-card reveal" style="--rot:-1.5deg">
+          <h4>Languages</h4>
+          <ul class="chips plain">
+            <li>Python</li><li>Java</li><li>Kotlin</li><li>C#</li><li>PHP</li>
+            <li>JavaScript</li><li>HTML/CSS</li><li>SQL</li><li>VB.NET</li>
+          </ul>
+        </div>
+        <div class="index-card reveal" style="--rot:1deg">
+          <h4>Databases &amp; Tools</h4>
+          <ul class="chips plain">
+            <li>MySQL</li><li>Git &amp; GitHub</li><li>Bash / CMD</li><li>XAMPP</li><li>Vercel</li><li>Railway</li>
+          </ul>
+        </div>
+        <div class="index-card reveal" style="--rot:-.8deg">
+          <h4>Design &amp; Multimedia</h4>
+          <ul class="chips plain">
+            <li>Photoshop</li><li>Illustrator</li><li>Premiere Pro</li><li>Krita</li>
+            <li>DaVinci Resolve</li><li>Filmora</li><li>Canva</li>
+          </ul>
+        </div>
+        <div class="index-card reveal" style="--rot:1.6deg">
+          <h4>Core Competencies</h4>
+          <ul class="chips plain">
+            <li>Full-stack development</li><li>Quality Assurance</li><li>UI/UX design</li><li>Hardware diagnostics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <header class="section-head reveal">
+        <h2><span class="scribble">Journey</span></h2>
+        <p>School, leadership and the workshops I've attended.</p>
+      </header>
+
+      <div class="journey">
+        <div class="paper lined notebook reveal" style="--rot:-.8deg">
+          <span class="spiral"></span>
+          <h3>Education</h3>
+          <ul class="timeline">
+            <li>
+              <span class="yr">2023 – Now</span>
+              <b>University of Rizal System — Morong Campus</b>
+              <em>Bachelor of Science in Computer Science</em>
+            </li>
+            <li>
+              <span class="yr">2021 – 2023</span>
+              <b>Angono National High School</b>
+              <em>Senior High — STEM</em>
+            </li>
+            <li>
+              <span class="yr">2017 – 2021</span>
+              <b>Francisco P. Felix Memorial National High School</b>
+              <em>Junior High School</em>
+            </li>
+            <li>
+              <span class="yr">2011 – 2017</span>
+              <b>Crossmount School of Arts and Trades</b>
+              <em>Elementary School</em>
+            </li>
+          </ul>
+        </div>
+
+        <div class="paper-green paper reveal" style="--rot:1deg">
+          <span class="tape tape-top"></span>
+          <h3>Leadership &amp; Involvement</h3>
+          <ul class="checklist">
+            <li><b>Public Information / Social Media Officer</b>, TIPA — co-organized campus programming seminars, workshops and technical events.</li>
+            <li><b>Public Information / Social Media Officer</b>, CAMSAA — event logistics, publication materials and student wellness activities.</li>
+            <li><b>Vice-President</b>, Class Officer — class coordination.</li>
+            <li><b>Technical Committee Member</b> — technical support for seminars and programs.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-head reveal">Certifications, Seminars &amp; Trainings</h3>
+      <div class="tickets">
+        <div class="ticket reveal" style="--rot:-1deg"><small>Cisco Networking Academy</small><b>Prompt Like an Engineer</b></div>
+        <div class="ticket reveal" style="--rot:.8deg"><small>Nov 14, 2026</small><b>TIPA CS Hackathon 2026</b><span>with DOST-ASTI</span></div>
+        <div class="ticket reveal" style="--rot:-.6deg"><small>Oct 30, 2026</small><b>AI Workshop</b><span>URS Morong × DOST-ASTI</span></div>
+        <div class="ticket reveal" style="--rot:1.2deg"><small>Oct 9, 2026</small><b>Beyond the Prompt: Building using AI Agents</b></div>
+        <div class="ticket reveal" style="--rot:-1.2deg"><small>Feb 9, 2026</small><b>Rises 2026 Research Congress</b></div>
+        <div class="ticket reveal" style="--rot:.6deg"><small>Jan 19, 2026</small><b>AI + You: Coding the Future of Careers in CS</b></div>
+        <div class="ticket reveal" style="--rot:-.8deg"><small>Dec 10, 2024</small><b>Ctrl + Alt + Succeed</b><span>Careers in Computer Science</span></div>
+        <div class="ticket reveal" style="--rot:1deg"><small>Sep 13, 2023</small><b>Digital Startup Development and Acceleration Program</b><span>DSDAP Caravan · URS</span></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="postcard reveal" style="--rot:-1deg">
+        <div class="postcard-left">
+          <h2>Let's <span class="marker">work together</span></h2>
+          <p>Have a project, a team to join or just want to say hi? Send me a note.</p>
+          <div class="btn-row">
+            <a class="btn btn-ink" href="mailto:kirtabueme15@gmail.com">✉ Email me</a>
+            <a class="btn btn-ghost" href="https://github.com/CheepyBBQ" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/abueme-kirt-7133a8367/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <div class="postcard-right">
+          <div class="postage">PH<br />2026</div>
+          <p class="addr">Kirt Abueme<br />Angono, Rizal<br />Philippines</p>
+          <p class="addr small">kirtabueme15@gmail.com<br />+63 960 391 5139</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Kirt Abueme · made with HTML, CSS &amp; JS · written on paper, mostly.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

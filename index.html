@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kirt Abueme — Portfolio</title>
   <meta name="description" content="Kirt Abueme — Computer Science student, full-stack developer and visual novel creator from Angono, Rizal." />
+  <meta name="theme-color" content="#cfb68a" />
+  <meta property="og:title" content="Kirt Abueme — Portfolio" />
+  <meta property="og:description" content="Computer Science student · full-stack developer · visual novel creator." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Special+Elite&display=swap" rel="stylesheet" />
@@ -19,6 +23,7 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
   <!-- Intro animation (plays on every visit / refresh) -->
   <div class="intro" id="intro" role="presentation">
@@ -97,6 +102,21 @@
       </g>
     </svg>
 
+    <svg class="d d-stain" data-speed="0.03" viewBox="0 0 200 200" style="top:57%;left:8%;--r:0deg">
+      <defs>
+        <filter id="roughRing" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="6" result="t" />
+          <feDisplacementMap in="SourceGraphic" in2="t" scale="8" />
+        </filter>
+      </defs>
+      <g filter="url(#roughRing)" fill="none" stroke="#6b4220" stroke-linecap="round">
+        <circle cx="100" cy="100" r="68" stroke-width="7" opacity=".17" />
+        <circle cx="100" cy="100" r="63" stroke-width="2" opacity=".2" />
+        <path d="M44 70a68 68 0 0 1 36-30" stroke-width="5" opacity=".14" />
+        <circle cx="168" cy="60" r="3" fill="#6b4220" stroke="none" opacity=".16" />
+      </g>
+    </svg>
+
     <div class="washi w-pink" data-speed="0.03" style="top:16%;left:-30px;--r:-24deg"></div>
     <div class="washi w-blue" data-speed="-0.02" style="top:56%;right:-40px;--r:28deg"></div>
     <div class="washi w-green" data-speed="0.03" style="top:80%;left:-36px;--r:20deg"></div>
@@ -104,16 +124,54 @@
 
   <div class="desk-glow"></div>
 
+  <!-- Scroll tracker: a paper plane flies its own winding route from point A to point B as you read -->
+  <div class="progress" id="progress" aria-hidden="true">
+    <svg class="flight" width="100%" height="72" preserveAspectRatio="none">
+      <defs>
+        <mask id="flownMask" maskUnits="userSpaceOnUse">
+          <path class="mask-path" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" />
+        </mask>
+      </defs>
+      <path class="route" fill="none" />
+      <path class="flown" fill="none" mask="url(#flownMask)" />
+      <circle class="pt-a" r="5" />
+      <g class="pt-b"><path d="M-7 -7 7 7M7 -7-7 7" /></g>
+      <g class="plane">
+        <g class="plane-shape">
+          <path class="wing-a" d="M24 0 -24 -15 -10 0Z" />
+          <path class="wing-b" d="M24 0 -10 0 -24 15Z" />
+          <path class="fold" d="M-10 0 -17 9 5 1Z" />
+          <path class="crease" d="M24 0-10 0" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Monogram sticker (appears after the hero) -->
+  <a class="brand" href="#top" aria-label="Back to the top — Kirt Abueme">⬆</a>
+
+  <!-- Back-to-top with a ring that fills as you scroll -->
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 60 60" aria-hidden="true">
+      <circle class="trk" cx="30" cy="30" r="25" />
+      <circle class="bar" cx="30" cy="30" r="25" pathLength="1" />
+    </svg>
+    <span class="pct" aria-hidden="true">0</span>
+    <span class="up" aria-hidden="true">↑</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <!-- Index-tab navigation -->
   <nav class="tabs" aria-label="Sections">
-    <a href="#top" class="tab t-yellow">Hello</a>
+    <a href="#top" class="tab t-yellow">Profile</a>
     <a href="#projects" class="tab t-pink">Projects</a>
     <a href="#skills" class="tab t-blue">Skills</a>
     <a href="#journey" class="tab t-green">Journey</a>
     <a href="#contact" class="tab t-orange">Contact</a>
   </nav>
 
-  <main>
+  <main id="main">
     <!-- HERO -->
     <section id="top" class="hero">
       <div class="polaroid reveal" style="--rot:-4deg">
@@ -141,6 +199,12 @@
           <a class="btn btn-ghost" href="https://github.com/CheepyBBQ" target="_blank" rel="noopener">GitHub</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/abueme-kirt-7133a8367/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+        <ul class="stats" aria-label="Highlights">
+          <li><b>1st</b><span>hackathon place</span></li>
+          <li><b data-count="200" data-suffix="+">200+</b><span>visual novel players</span></li>
+          <li><b data-count="4">4</b><span>featured projects</span></li>
+          <li><b data-count="8">8</b><span>seminars &amp; trainings</span></li>
+        </ul>
       </div>
 
       <div class="sticky yellow drag reveal" style="--rot:5deg" data-hint>
@@ -151,11 +215,14 @@
         <span class="pin"></span>
         <p>psst... you can drag these notes around ✏️</p>
       </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span>scroll</span><i>↓</i></div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <header class="section-head reveal">
+        <p class="eyebrow">01 · the work</p>
         <h2><span class="scribble">Projects</span></h2>
         <p>Pinned to the board — click a note's button to open the live project.</p>
       </header>
@@ -254,6 +321,7 @@
     <!-- SKILLS -->
     <section id="skills" class="section">
       <header class="section-head reveal">
+        <p class="eyebrow">02 · the toolbox</p>
         <h2><span class="scribble">Skills</span></h2>
         <p>My toolbox, written on index cards.</p>
       </header>
@@ -291,6 +359,7 @@
     <!-- JOURNEY -->
     <section id="journey" class="section">
       <header class="section-head reveal">
+        <p class="eyebrow">03 · the story so far</p>
         <h2><span class="scribble">Journey</span></h2>
         <p>School, leadership and the workshops I've attended.</p>
       </header>
@@ -352,10 +421,12 @@
     <section id="contact" class="section">
       <div class="postcard reveal" style="--rot:-1deg">
         <div class="postcard-left">
+          <p class="eyebrow">04 · say hi</p>
           <h2>Let's <span class="marker">work together</span></h2>
           <p>Have a project, a team to join or just want to say hi? Send me a note.</p>
           <div class="btn-row">
             <a class="btn btn-ink" href="mailto:kirtabueme15@gmail.com">✉ Email me</a>
+            <button class="btn btn-ghost" type="button" data-copy="kirtabueme15@gmail.com">Copy email</button>
             <a class="btn btn-ghost" href="https://github.com/CheepyBBQ" target="_blank" rel="noopener">GitHub</a>
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/abueme-kirt-7133a8367/" target="_blank" rel="noopener">LinkedIn</a>
           </div>
@@ -370,7 +441,7 @@
   </main>
 
   <footer>
-    <p>© <span id="year">2026</span> Kirt Abueme · made with HTML, CSS &amp; JS · written on paper, mostly.</p>
+    <p>© <span id="year">2026</span> Kirt Abueme · made with HTML, CSS &amp; JS - University of Rizal System.</p>
   </footer>
 
   <script src="script.js"></script>
